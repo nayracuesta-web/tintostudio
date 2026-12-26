@@ -165,3 +165,25 @@ main {
 .estrategiacontenido {
     text-align: center;
 }
+.creacioncontenido {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.creacioncontenido p {
+    font-size: 37px;
+    line-height: 1.5;
+    text-align: center;
+    font-family: 'Arial Black', sans-serif;
+    color: rgb(129, 27, 27);
+}
+.diseño {
+    border: 8px solid rgb(117, 26, 26);
+    border-radius: 20px;
+    width: 60%;
+    background-color: rgb(140, 203, 219);
+}
+.diseño p {
+    color: rgb(0, 0, 0);
+}

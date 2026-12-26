@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="tintostudio_estilo.css">
+    <title>Tinto Studio</title>
+    <link rel="icon" href="Imágenes\favicon logo.png">
+</head>
+
+<body>
+ <h1>PROYECTOS</h1>
+
+    <h2>GM FORMACIÓN</h2>
+    <p>GM FORMACIÓN es una empresa dedicada a la formación y desarrollo profesional en el ámbito de la seguridad</p>
+    <h2>CC WAXMELTS</h2>
+    <p>CC WAXMELTS es una marca especializada en la creación de velas aromáticas de alta calidad. Su enfoque se centra en el uso de ingredientes naturales y la elaboración artesanal de cada producto</p>
+    
+</body>
+</html>
