@@ -1,0 +1,59 @@
+.franja-roja {
+    background-color: rgb(99, 12, 12);
+    width: 100%;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.franja-roja h1 {
+    color: white;
+    font-size: 35px;
+}
+body {
+    background-color: white;
+    color: black;
+    font-size: 16px;
+}
+a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-family: Arial Black, sans-serif;
+}
+h1 {
+    color: black;
+    font-size: 32px;
+    text-align: center;
+    font-family: Arial Black, sans-serif;
+}
+
+h2 {
+    color: white;
+    font-size: 18px;
+    font-family: 'Arial Black', sans-serif;
+}
+
+p {
+    font-size: 50px;
+    line-height: 1.5;
+    text-align: center;
+    font-family: 'Arial Black', sans-serif;
+    color: black;
+}
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background-color: rgb(99, 12, 12);
+}
+main {
+    background-color: rgb(242, 250, 131);
+    height: 100%;
+    width: 100%;
+}
+.container {
+    display: grid;
+    grid-template-rows: auto 1fr;
+}

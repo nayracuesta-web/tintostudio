@@ -1,98 +1,54 @@
-/* Estilos generales */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Cuerpo de la página */
 body {
     background-color: white;
-    color: rgb(0, 0, 0);
+    color: black;
     font-size: 16px;
 }
 
-/* Títulos */
 h1 {
-    color: rgb(0, 0, 0);
+    color: black;
     font-size: 32px;
     text-align: center;
     font-family: Arial Black, sans-serif;
-
 }
 
 h2 {
-    color: rgb(255, 255, 255);
-    font-size: 32px;
+    color: white;
+    font-size: 18px;
     font-family: 'Arial Black', sans-serif;
 }
 
-/* Párrafos */
 p {
-    font-size: 16px;
+    font-size: 50px;
     line-height: 1.5;
     text-align: center;
     font-family: 'Arial Black', sans-serif;
-    color: rgb(0, 0, 0);
-    font-size: 50px;
-}
-.tarifas {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    margin-top: 20px;
-}
-/* Imágenes */
-.tarifas img {
-    width: auto;
-    height: 500px;
-    border-radius: 20px;
+    color: black;
 }
 
-/* Enlaces */
 a {
-    color: rgb(41, 109, 255);
-    text-decoration: none;
-    font-family: Arial Black    , sans-serif;
-}
-
-/* Contenido principal */
-main {
-    padding: 20px;
-}
-
-/* Pie de página */
-footer {
-    background-color: black;
-    color: white;
-    padding: 20px;
-    text-align: center;
-}
-
-
-.franja-roja h1 {
     color: rgb(255, 255, 255);
-    font-size: 35px;
-    margin: 0;
-}
-.menu {
-    display: flex;
-    justify-content: space-between;
-}
-body {
-    margin: 0;
+    text-decoration: none;
+    font-family: Arial Black, sans-serif;
 }
 
-/* CABECERA FIJA */
+.container {
+    display: grid;
+    grid-template-rows: auto 1fr;
+}
+
 .cabecera {
-    position: fixed;
+    position: sticky;
     top: 0;
-    left: 0;
-    width: 100%;
     z-index: 1000;
 }
 
-/* FRANJA ROJA */
 .franja-roja {
     background-color: rgb(99, 12, 12);
     width: 100%;
@@ -102,33 +58,11 @@ body {
     align-items: center;
 }
 
-main {
-    background-color: rgb(242, 250, 131);
-    height: 100%;
-    width: 100%;
-}
-.container {
-    display: grid;
-    grid-template-rows: auto 1fr;
-}
-.cabecera {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
+.franja-roja h1 {
+    color: white;
+    font-size: 35px;
 }
 
-main {
-    min-height: 100vh;
-}
-.franja-roja h1 {
-    color: rgb(255, 255, 255);
-    font-size: 35px;
-    margin: 0;
-}
-.menu a {
-    color: rgb(255, 255, 255);
-}
-/* MENÚ */
 .menu {
     display: flex;
     justify-content: space-between;
@@ -137,15 +71,33 @@ main {
     background-color: rgb(99, 12, 12);
 }
 
-.menu h2 {
-    font-size: 18px;
+main {
+    background-color: rgb(242, 250, 131);
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
 }
+
+.tarifas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.tarifas img {
+    width: auto;
+    height: 500px;
+    border-radius: 20px;
+}
+
 .estrategia {
     display: flex;
     justify-content: center;
     gap: 20px;
     margin-top: 20px;
 }
+
 .estrategia p {
     font-size: 35px;
     line-height: 1.5;
@@ -153,37 +105,50 @@ main {
     font-family: 'Arial Black', sans-serif;
     color: rgb(129, 27, 27);
 }
+
 .planificación {
     border: 8px solid rgb(117, 26, 26);
     border-radius: 20px;
     width: 60%;
     background-color: rgb(140, 203, 219);
 }
+
 .planificación p {
-    color: rgb(0, 0, 0);
+    color: black;
 }
+
 .estrategiacontenido {
     text-align: center;
 }
-.creacioncontenido {
+
+.servicios {
     display: flex;
-    justify-content: center;
-    gap: 20px;
-    margin-top: 20px;
+    flex-direction: column;
+    gap: 15px;
+    margin: 20px 12px;
 }
-.creacioncontenido p {
-    font-size: 37px;
-    line-height: 1.5;
-    text-align: center;
+
+.servicio {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+}
+
+.titulo {
+    font-size: 35px;
     font-family: 'Arial Black', sans-serif;
     color: rgb(129, 27, 27);
+    text-align: center;
 }
-.diseño {
-    border: 8px solid rgb(117, 26, 26);
-    border-radius: 20px;
-    width: 60%;
+
+.explicacion {
+    color: black;
+    border: 5px solid rgb(117, 26, 26);
+    border-radius: 15px;
     background-color: rgb(140, 203, 219);
-}
-.diseño p {
-    color: rgb(0, 0, 0);
+    padding: 15px;
+    font-size: 27px;
+    font-family: 'Arial Black', sans-serif;
+    text-align: center;
 }
