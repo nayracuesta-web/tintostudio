@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.franja-roja {
+    background-color: rgb(99, 12, 12);
+    width: 100%;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.franja-roja h1 {
+    color: white;
+    font-size: 35px;
+}
+body {
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    margin: 0;
+}
+a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-family: Arial Black, sans-serif;
+}
+h1 {
+    color: black;
+    font-size: 50px;
+    text-align: center;
+    font-family: Arial Black, sans-serif;
+}
+
+h2 {
+    color: white;
+    font-size: 18px;
+    font-family: 'Arial Black', sans-serif;
+}
+
+p {
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: justify;
+    font-family: 'Arial Black', sans-serif;
+    color: black;
+    margin-right: 50px;
+    margin-left: 50px;
+}
+h3 {
+    font-family: Arial Black, sans-serif;
+    font-size: 25px;
+    text-align: center;
+    color:rgb(99, 12, 12)
+}
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background-color: rgb(99, 12, 12);
+}
+main {
+    background-color:rgb(255, 255, 255);
+    height: 100%;
+    width: 100%;
+}
+.container {
+    display: grid;
+    grid-template-rows: auto 1fr;
+}
+.Chicas {
+    display: grid;
+    grid-template-columns: 400px 400px;
+    grid-template-rows: auto auto;
+    column-gap: 20px;
+    row-gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.Chicas img {
+    width: 400px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.Chicas p {
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: justify;
+}
+span{
+    color:rgb(99, 12, 12);
+}
